@@ -1,0 +1,38 @@
+name: Verify Release Manifest
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+jobs:
+  verify-manifest:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout release metadata
+        uses: actions/checkout@v4
+
+      - name: Validate latest.json and SHA256SUMS.txt consistency
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          if (-not (Test-Path "latest.json")) { throw "Missing latest.json" }
+          if (-not (Test-Path "SHA256SUMS.txt")) { throw "Missing SHA256SUMS.txt" }
+
+          $meta = Get-Content "latest.json" -Raw | ConvertFrom-Json
+          if ([string]::IsNullOrWhiteSpace($meta.version) -or [string]::IsNullOrWhiteSpace($meta.tag)) {
+            throw "latest.json missing version or tag"
+          }
+          if ($env:GITHUB_REF_TYPE -eq "tag" -and $env:GITHUB_REF_NAME -ne $meta.tag) {
+            throw "Tag $($env:GITHUB_REF_NAME) does not match latest.json tag $($meta.tag)"
+          }
+
+          $sums = Get-Content "SHA256SUMS.txt" -Raw
+          if ($sums -notmatch [regex]::Escape($meta.assets.installer.sha256)) {
+            throw "Installer SHA256 in latest.json not found in SHA256SUMS.txt"
+          }
+          if ($sums -notmatch [regex]::Escape($meta.assets.portable.sha256)) {
+            throw "Portable SHA256 in latest.json not found in SHA256SUMS.txt"
+          }
+          Write-Host "Manifest verified cleanly for $($meta.tag) ($($meta.version))"

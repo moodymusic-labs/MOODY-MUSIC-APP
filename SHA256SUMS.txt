@@ -1,0 +1,3 @@
+66714285ac0abb868a7e7d1006859a25bc96b3aeb8edc1e10c9a16d1a0ed5e74  MoodyMusic-Setup.exe
+66714285ac0abb868a7e7d1006859a25bc96b3aeb8edc1e10c9a16d1a0ed5e74  MoodyMusic-1.0.0-setup.exe
+3f9e7ba544f87ee3acce9bbe1c37812bad853ca809c82d398328951ddee63a8f  MoodyMusic-Portable.exe

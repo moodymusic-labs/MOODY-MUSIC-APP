@@ -1,0 +1,28 @@
+﻿{
+    "name":  "MOODY MUSIC",
+    "version":  "1.0.0",
+    "tag":  "v1.0.0",
+    "published_at":  "2026-12-05T10:24:00Z",
+    "platform":  "windows-x64",
+    "signing":  {
+                    "mode":  "self-signed-authenticode",
+                    "timestamp_url":  "http://timestamp.digicert.com",
+                    "thumbprint":  "6BEBF42A346AEF3E137D55261FD08501636A58FC",
+                    "subject":  "CN=MOODY MUSIC, O=MOODY MUSIC, C=IN"
+                },
+    "assets":  {
+                   "installer":  {
+                                     "filename":  "MoodyMusic-Setup.exe",
+                                     "versioned_filename":  "MoodyMusic-1.0.0-setup.exe",
+                                     "url":  "https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.0/MoodyMusic-Setup.exe",
+                                     "size_bytes":  11071664,
+                                     "sha256":  "66714285ac0abb868a7e7d1006859a25bc96b3aeb8edc1e10c9a16d1a0ed5e74"
+                                 },
+                   "portable":  {
+                                    "filename":  "MoodyMusic-Portable.exe",
+                                    "url":  "https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.0/MoodyMusic-Portable.exe",
+                                    "size_bytes":  31029536,
+                                    "sha256":  "3f9e7ba544f87ee3acce9bbe1c37812bad853ca809c82d398328951ddee63a8f"
+                                }
+               }
+}
