@@ -32,6 +32,9 @@ jobs:
           if ($sums -notmatch [regex]::Escape($meta.assets.installer.sha256)) {
             throw "Installer SHA256 in latest.json not found in SHA256SUMS.txt"
           }
+          if ($meta.assets.msi -and ($sums -notmatch [regex]::Escape($meta.assets.msi.sha256))) {
+            throw "MSI SHA256 in latest.json not found in SHA256SUMS.txt"
+          }
           if ($sums -notmatch [regex]::Escape($meta.assets.portable.sha256)) {
             throw "Portable SHA256 in latest.json not found in SHA256SUMS.txt"
           }
