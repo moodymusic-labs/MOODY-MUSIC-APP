@@ -1,8 +1,8 @@
 ﻿{
     "name":  "MOODY MUSIC",
-    "version":  "1.0.1",
-    "tag":  "v1.0.1",
-    "published_at":  "2026-12-06T03:05:11Z",
+    "version":  "1.0.2",
+    "tag":  "v1.0.2",
+    "published_at":  "2026-12-09T03:45:39Z",
     "platform":  "windows-x64",
     "signing":  {
                     "mode":  "self-signed-authenticode",
@@ -13,16 +13,16 @@
     "assets":  {
                    "installer":  {
                                      "filename":  "MoodyMusic-Setup.exe",
-                                     "versioned_filename":  "MoodyMusic-1.0.1-setup.exe",
-                                     "url":  "https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.1/MoodyMusic-Setup.exe",
-                                     "size_bytes":  11078952,
-                                     "sha256":  "66b3391353f273270150963b7ed90ee811b72a672928f2d821f90a765c8f63a2"
+                                     "versioned_filename":  "MoodyMusic-1.0.2-setup.exe",
+                                     "url":  "https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.2/MoodyMusic-Setup.exe",
+                                     "size_bytes":  11353832,
+                                     "sha256":  "33604de84f607017a5820f1938100dc8d43a3ece095adeec4f6d8819286f71f0"
                                  },
                    "portable":  {
                                     "filename":  "MoodyMusic-Portable.exe",
-                                    "url":  "https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.1/MoodyMusic-Portable.exe",
-                                    "size_bytes":  31076640,
-                                    "sha256":  "cb9dd1f893349feac12eb1ce3f18ec535e3443efe8020edf617930aa688b5280"
+                                    "url":  "https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.2/MoodyMusic-Portable.exe",
+                                    "size_bytes":  33177888,
+                                    "sha256":  "c6df2c3ef4d9cd4aa5cc96ef78ba7f8fa9974b56cabf6b5783c434a8fe692e41"
                                 }
                }
 }
