@@ -6,13 +6,13 @@
 
 ---
 
-## Downloads (`v1.0.2`)
+## Downloads (`v1.0.3`)
 
 | Package | Description | Direct Link |
 | :--- | :--- | :--- |
 | **Windows Installer EXE (Recommended)** | Per-user Inno Setup x64 installer (`%LOCALAPPDATA%\Programs\MOODY MUSIC`, Start Menu & Desktop shortcuts, clean Uninstaller, no admin UAC required) | [Download MoodyMusic-Setup.exe](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/latest/download/MoodyMusic-Setup.exe) |
-| **Windows Installer MSI** | Per-user Windows Installer `.msi` x64 package (`MoodyMusic-Setup.msi` / `MoodyMusic-1.0.2.msi`, silent deployable via `msiexec /i MoodyMusic-Setup.msi /qn`) | [Download MoodyMusic-Setup.msi](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/latest/download/MoodyMusic-Setup.msi) |
-| **Versioned Installers** | Tag-pinned installers for `v1.0.2` | [MoodyMusic-1.0.2-setup.exe](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.2/MoodyMusic-1.0.2-setup.exe) · [MoodyMusic-1.0.2.msi](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.2/MoodyMusic-1.0.2.msi) |
+| **Windows Installer MSI** | Per-user Windows Installer `.msi` x64 package (`MoodyMusic-Setup.msi` / `MoodyMusic-1.0.3.msi`, silent deployable via `msiexec /i MoodyMusic-Setup.msi /qn`) | [Download MoodyMusic-Setup.msi](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/latest/download/MoodyMusic-Setup.msi) |
+| **Versioned Installers** | Tag-pinned installers for `v1.0.3` | [MoodyMusic-1.0.3-setup.exe](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.3/MoodyMusic-1.0.3-setup.exe) · [MoodyMusic-1.0.3.msi](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.3/MoodyMusic-1.0.3.msi) |
 | **Portable Executable** | Standalone single-file Windows x64 binary (`MoodyMusic-Portable.exe`) | [Download MoodyMusic-Portable.exe](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/latest/download/MoodyMusic-Portable.exe) |
 | **Update Feed & Checksums** | Structured version metadata & SHA-256 verification | [latest.json](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/latest/download/latest.json) · [SHA256SUMS.txt](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/latest/download/SHA256SUMS.txt) |
 
@@ -22,13 +22,13 @@
 
 ```powershell
 Get-FileHash .\MoodyMusic-Setup.exe -Algorithm SHA256
-# Expected v1.0.2: 4737F29E8B7F88785061E167C38DCAC4849DCB2F232CA32E5B1DE39DD41E484D
+# Expected v1.0.3: 50F506D853E12A33B5E284A0975AC8AE9B6E0F35820ABE1FE8E9314F8AC8D614
 
 Get-FileHash .\MoodyMusic-Setup.msi -Algorithm SHA256
-# Expected v1.0.2: 758A3655BD2867817AAEB2D29F7F018259FEEC645102D053B56A8189AA03BCC7
+# Expected v1.0.3: 74F6D557F8F6B77AD03C254D4641D7993B2D86F50511D8E6A892C2A9642215BF
 
 Get-FileHash .\MoodyMusic-Portable.exe -Algorithm SHA256
-# Expected v1.0.2: 72480FE8E7E2E6D914E678296B0D06D2A4783C62EF45A87F87D33E9F915EA218
+# Expected v1.0.3: EA01FD8A42B2DA93817D228D21EAC9F7BBC67EE3B2FE653912EA583F97E0CEEB
 ```
 
 ## Windows SmartScreen & Code Signing Notice
