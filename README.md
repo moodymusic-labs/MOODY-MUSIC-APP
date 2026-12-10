@@ -1,4 +1,4 @@
-# MOODY MUSIC for Windows
+﻿# MOODY MUSIC for Windows
 
 **Fits in Every Mood.** Hardware-aware Hi-Fi audio player with a 10-Band Live Parametric DSP Equalizer, built-in real-time FFT spectrum analyzer, synced lyrics, multi-device playback sync, and Jams.
 
@@ -10,11 +10,11 @@
 
 | Package | Description | Direct Link |
 | :--- | :--- | :--- |
-| **Windows Installer EXE (Recommended)** | Per-user Inno Setup x64 installer (`%LOCALAPPDATA%\Programs\MOODY MUSIC`, Start Menu & Desktop shortcuts, clean Uninstaller, no admin UAC required) | [Download MoodyMusic-Setup.exe](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/latest/download/MoodyMusic-Setup.exe) |
-| **Windows Installer MSI** | Per-user Windows Installer `.msi` x64 package (`MoodyMusic-Setup.msi` / `MoodyMusic-1.0.3.msi`, silent deployable via `msiexec /i MoodyMusic-Setup.msi /qn`) | [Download MoodyMusic-Setup.msi](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/latest/download/MoodyMusic-Setup.msi) |
-| **Versioned Installers** | Tag-pinned installers for `v1.0.3` | [MoodyMusic-1.0.3-setup.exe](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.3/MoodyMusic-1.0.3-setup.exe) · [MoodyMusic-1.0.3.msi](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.3/MoodyMusic-1.0.3.msi) |
-| **Portable Executable** | Standalone single-file Windows x64 binary (`MoodyMusic-Portable.exe`) | [Download MoodyMusic-Portable.exe](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/latest/download/MoodyMusic-Portable.exe) |
-| **Update Feed & Checksums** | Structured version metadata & SHA-256 verification | [latest.json](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/latest/download/latest.json) · [SHA256SUMS.txt](https://github.com/wynoislive/MOODY-MUSIC-APP/releases/latest/download/SHA256SUMS.txt) |
+| **Windows Installer EXE (Recommended)** | Per-user Inno Setup x64 installer (`%LOCALAPPDATA%\Programs\MOODY MUSIC`, Start Menu & Desktop shortcuts, clean Uninstaller, no admin UAC required) | [Download MoodyMusic-Setup.exe](https://github.com/moodymusic-labs/MOODY-MUSIC-APP/releases/latest/download/MoodyMusic-Setup.exe) |
+| **Windows Installer MSI** | Per-user Windows Installer `.msi` x64 package (`MoodyMusic-Setup.msi` / `MoodyMusic-1.0.3.msi`, silent deployable via `msiexec /i MoodyMusic-Setup.msi /qn`) | [Download MoodyMusic-Setup.msi](https://github.com/moodymusic-labs/MOODY-MUSIC-APP/releases/latest/download/MoodyMusic-Setup.msi) |
+| **Versioned Installers** | Tag-pinned installers for `v1.0.3` | [MoodyMusic-1.0.3-setup.exe](https://github.com/moodymusic-labs/MOODY-MUSIC-APP/releases/download/v1.0.3/MoodyMusic-1.0.3-setup.exe) Â· [MoodyMusic-1.0.3.msi](https://github.com/moodymusic-labs/MOODY-MUSIC-APP/releases/download/v1.0.3/MoodyMusic-1.0.3.msi) |
+| **Portable Executable** | Standalone single-file Windows x64 binary (`MoodyMusic-Portable.exe`) | [Download MoodyMusic-Portable.exe](https://github.com/moodymusic-labs/MOODY-MUSIC-APP/releases/latest/download/MoodyMusic-Portable.exe) |
+| **Update Feed & Checksums** | Structured version metadata & SHA-256 verification | [latest.json](https://github.com/moodymusic-labs/MOODY-MUSIC-APP/releases/latest/download/latest.json) Â· [SHA256SUMS.txt](https://github.com/moodymusic-labs/MOODY-MUSIC-APP/releases/latest/download/SHA256SUMS.txt) |
 
 ---
 
@@ -43,4 +43,4 @@ Because releases use a **free self-signed certificate** rather than a paid EV/OV
 
 ## Links
 - Web Player & Account: [https://moodymusic.xyz](https://moodymusic.xyz)
-- Releases & Update Tags: [https://github.com/wynoislive/MOODY-MUSIC-APP/releases](https://github.com/wynoislive/MOODY-MUSIC-APP/releases)
+- Releases & Update Tags: [https://github.com/moodymusic-labs/MOODY-MUSIC-APP/releases](https://github.com/moodymusic-labs/MOODY-MUSIC-APP/releases)

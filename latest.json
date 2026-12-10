@@ -14,20 +14,20 @@
                    "installer":  {
                                      "filename":  "MoodyMusic-Setup.exe",
                                      "versioned_filename":  "MoodyMusic-1.0.3-setup.exe",
-                                     "url":  "https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.3/MoodyMusic-Setup.exe",
+                                     "url":  "https://github.com/moodymusic-labs/MOODY-MUSIC-APP/releases/download/v1.0.3/MoodyMusic-Setup.exe",
                                      "size_bytes":  11436256,
                                      "sha256":  "50f506d853e12a33b5e284a0975ac8ae9b6e0f35820abe1fe8e9314f8ac8d614"
                                  },
                    "msi":  {
                                "filename":  "MoodyMusic-Setup.msi",
                                "versioned_filename":  "MoodyMusic-1.0.3.msi",
-                               "url":  "https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.3/MoodyMusic-Setup.msi",
+                               "url":  "https://github.com/moodymusic-labs/MOODY-MUSIC-APP/releases/download/v1.0.3/MoodyMusic-Setup.msi",
                                "size_bytes":  10579968,
                                "sha256":  "74f6d557f8f6b77ad03c254d4641d7993b2d86f50511d8e6a892c2a9642215bf"
                            },
                    "portable":  {
                                     "filename":  "MoodyMusic-Portable.exe",
-                                    "url":  "https://github.com/wynoislive/MOODY-MUSIC-APP/releases/download/v1.0.3/MoodyMusic-Portable.exe",
+                                    "url":  "https://github.com/moodymusic-labs/MOODY-MUSIC-APP/releases/download/v1.0.3/MoodyMusic-Portable.exe",
                                     "size_bytes":  33727776,
                                     "sha256":  "ea01fd8a42b2da93817d228d21eac9f7bbc67ee3b2fe653912ea583f97e0ceeb"
                                 }
